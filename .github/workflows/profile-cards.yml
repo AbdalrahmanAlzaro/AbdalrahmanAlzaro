@@ -1,0 +1,36 @@
+name: Profile cards
+
+on:
+  push:
+    branches: [main]
+    paths: ['profile/**', 'package.json']
+  schedule:
+    - cron: '17 3 * * *'   # every day, 06:17 Amman time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Get real numbers from GitHub
+        run: node profile/fetch-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+      - name: Draw the cards
+        run: node profile/generate.mjs
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Update profile cards"
+          git push

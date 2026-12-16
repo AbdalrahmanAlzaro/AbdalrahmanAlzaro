@@ -1,0 +1,15 @@
+{
+  "name": "abdalrahmanalzaro-profile",
+  "version": "1.0.0",
+  "description": "Animated GitHub profile cards",
+  "scripts": {
+    "build": "node profile/generate.mjs",
+    "stats": "node profile/fetch-stats.mjs"
+  },
+  "dependencies": {
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0",
+    "simple-icons": "^16.41.0"
+  },
+  "private": true
+}

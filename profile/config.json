@@ -1,0 +1,36 @@
+{
+  "username": "AbdalrahmanAlzaro",
+  "name": "Abdalrahman Alzaro",
+  "pixelName": "ABDALRAHMAN",
+  "role": "Full-Stack Developer",
+  "location": "Jordan",
+  "accent": "red",
+
+  "about": [
+    { "msg": "Full-stack developer building web apps end to end", "tag": "HEAD -> main" },
+    { "msg": "Ship with TypeScript, React and Node.js on the front and back" },
+    { "msg": "Also work with C# / .NET and PHP for backends" },
+    { "msg": "Studied Information Systems at the Hashemite University" },
+    { "msg": "Learn at least one new thing every day" },
+    { "msg": "Football fan, on and off the pitch", "tag": "origin" }
+  ],
+
+  "stack": [
+    "HTML5", "CSS", "JavaScript", "TypeScript", "React", "Next.js",
+    "Node.js", "Tailwind CSS", "Bootstrap", "PHP", "C# / .NET", "Git"
+  ],
+
+  "projects": [
+    { "repo": "rafeeq" },
+    { "repo": "zat" },
+    { "repo": "My-portfolio" },
+    { "repo": "UI-Interaction" }
+  ],
+
+  "links": {
+    "github": "https://github.com/AbdalrahmanAlzaro",
+    "linkedin": "",
+    "instagram": "",
+    "email": ""
+  }
+}
